@@ -1,5 +1,9 @@
 # Changelog
 
+## [0.5.0] - 2026-12-04
+
+* Breaking: on json 0.5.0, which `AwsCredentials.Container` re-exports; see its changelog for what replaces the declarations it changed
+
 ## [0.4.1] - 2026-11-24
 
 * On leancrypto 0.5.0 and leancurl 0.4.0
